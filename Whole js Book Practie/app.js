@@ -97,7 +97,7 @@
 // console.log(str.toUpperCase());
 
 // function  capitializeCase() {
-    // for(var i = 0 ; i < str.length ; i++){
+// for(var i = 0 ; i < str.length ; i++){
 //  console.log(str.slice(i , i+2))
 //  if(str.slice(i , i+2) == "  "){
 // alert("Double space not allow")
@@ -177,3 +177,87 @@
 // default : console.log("Invalid Day");
 
 // }
+
+// let i = 1;
+
+// while (i <= 5) {
+//     console.log(i);
+//     i++
+// }
+
+// let i = 1
+// do {
+
+//     console.log(i);
+//    i++
+// } while (i <= 5);
+
+// const input = document.getElementById("input")
+// console.log(input);
+
+// const getInput =  () => {
+// console.log(input.value);
+// console.log(input.hasAttribute("placeholder"));
+// console.log(input.getAttribute("type"));
+// input.setAttribute("placeholder", "Enter your name")
+
+// }
+
+
+// const plan1 = {
+//     name: "Basic",
+//     price: 3.99,
+//     space: 100,
+//     transfer: 1000,
+//     pages: 10
+// };
+
+// const plan2 = {
+//     name: "Professional",
+//     price: 5.99,
+//     space: 500,
+//     transfer: 5000,
+//     pages: 50
+// };
+
+// const plan3 = {
+//     name: "Basic",
+//     price: 3.99,
+//     space: 100,
+//     transfer: 1000,
+//     pages: 10
+// };
+
+
+const table = document.getElementById('table')
+
+function Packages(name, price, space, transfer, pages) {
+    this.name = name
+    this.price = price
+    this.space = space
+    this.transfer = transfer
+    this.pages = pages
+}
+
+
+const packages = [
+    new Packages("Basic", 3.99, 100, 1000, 10),
+    new Packages("Professional", 5.99, 500, 5000, 50),
+    new Packages("ultimate", 9.99, 2000, 2000, 500)
+]
+
+console.log(packages);
+
+
+
+for(obj of packages){
+console.log(obj);
+table.innerHTML += `<tr>
+<th>${obj.name}</th>
+<td>$${obj.price}</td>
+<td>${obj.space} GB</td>
+<td>${obj.transfer} GB/MO</td>
+<td>${obj.pages} GB/MO</td>
+</tr>`
+
+}
